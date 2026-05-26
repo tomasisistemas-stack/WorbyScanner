@@ -1,0 +1,344 @@
+inherited frmPrincipal_LgXhdpiTb: TfrmPrincipal_LgXhdpiTb
+  ClientHeight = 829
+  ClientWidth = 480
+  DesignerMasterStyle = 3
+  inherited VertScrollBox1: TVertScrollBox
+    Size.Width = 480.000000000000000000
+    Size.Height = 682.000000000000000000
+    Viewport.Width = 475.000000000000000000
+    Viewport.Height = 677.000000000000000000
+  end
+  inherited lbottom: TLayout
+    Position.Y = 739.000000000000000000
+    Size.Width = 480.000000000000000000
+    inherited lyProdutos: TLayout
+      inherited rProdutos: TRectangle
+        inherited ImProdutos: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+        end
+      end
+    end
+    inherited lyInventario: TLayout
+      inherited rIventario: TRectangle
+        inherited ImInventario: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+        end
+      end
+    end
+    inherited lyImpressao: TLayout
+      inherited rImpressao: TRectangle
+        inherited imImpressao: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+        end
+      end
+    end
+    inherited lySaidas: TLayout
+      inherited rSaidas: TRectangle
+        inherited ImSaidas: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+        end
+      end
+    end
+    inherited lyEntradas: TLayout
+      inherited rEntradas: TRectangle
+        inherited ImEntradas: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+        end
+      end
+    end
+    inherited rfundo: TRectangle
+      Size.Width = 252.000000000000000000
+    end
+  end
+  inherited ltop: TLayout
+    Size.Width = 480.000000000000000000
+    inherited Rectangle1: TRectangle
+      Size.Width = 480.000000000000000000
+      inherited lbMenu: TLabel
+        Size.Width = 480.000000000000000000
+      end
+      inherited imgMenu: TImage
+        MultiResBitmap.Height = 512
+        MultiResBitmap.Width = 512
+      end
+    end
+  end
+  inherited tcMenu: TTabControl
+    Size.Width = 480.000000000000000000
+    Size.Height = 682.000000000000000000
+    Sizes = (
+      480s
+      682s
+      480s
+      682s
+      480s
+      682s
+      480s
+      682s
+      480s
+      682s)
+    inherited tbProdutos: TTabItem
+      ExplicitSize.cx = 8.000000000000000000
+      ExplicitSize.cy = 8.000000000000000000
+      inherited lbProdutosDetalhe: TListBox
+        Size.Width = 480.000000000000000000
+        Size.Height = 612.000000000000000000
+        Viewport.Width = 480.000000000000000000
+        Viewport.Height = 612.000000000000000000
+        inherited lbDescProduto: TListBoxItem
+          Size.Width = 475.000000000000000000
+        end
+        inherited ListBoxItem2: TListBoxItem
+          Size.Width = 480.000000000000000000
+        end
+        inherited lbUnidade: TListBoxItem
+          Size.Width = 475.000000000000000000
+        end
+        inherited ListBoxItem3: TListBoxItem
+          Size.Width = 480.000000000000000000
+        end
+        inherited lbQtdeEstoque: TListBoxItem
+          Size.Width = 475.000000000000000000
+        end
+        inherited ListBoxItem4: TListBoxItem
+          Size.Width = 480.000000000000000000
+        end
+        inherited lbQtdReservada: TListBoxItem
+          Size.Width = 475.000000000000000000
+        end
+        inherited Preco: TListBoxItem
+          Size.Width = 480.000000000000000000
+        end
+        inherited lbPreco: TListBoxItem
+          Size.Width = 475.000000000000000000
+        end
+        inherited imgProduto: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+          Position.Y = -110.000000000000000000
+          Size.Width = 50.000000000000000000
+        end
+      end
+      inherited layCodeBarProdutos: TLayout
+        Size.Width = 480.000000000000000000
+        inherited RoundRect1: TRoundRect
+          Size.Width = 480.000000000000000000
+        end
+        inherited edcodebarProdutos: TEdit
+          Size.Width = 375.000000000000000000
+        end
+        inherited imScannerProdutos: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+          Position.X = 410.000000000000000000
+        end
+      end
+      inherited imgCameraProdutos: TImage
+        MultiResBitmap.Height = 117
+        MultiResBitmap.Width = 117
+        MultiResBitmap.LoadSize = 1
+      end
+    end
+    inherited tbInventario: TTabItem
+      ExplicitSize.cx = 8.000000000000000000
+      ExplicitSize.cy = 8.000000000000000000
+      inherited layCodeBarInventario: TLayout
+        Size.Width = 480.000000000000000000
+        inherited RoundRect2: TRoundRect
+          Size.Width = 480.000000000000000000
+        end
+        inherited edcodebarInventario: TEdit
+          Size.Width = 375.000000000000000000
+        end
+        inherited imScannerInventario: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+          Position.X = 410.000000000000000000
+        end
+      end
+      inherited layPeriodo: TLayout
+        Size.Width = 480.000000000000000000
+        inherited LayDtIni: TLayout
+          Size.Width = 239.999969482421900000
+          inherited RoundRect3: TRoundRect
+            Size.Width = 239.999969482421900000
+          end
+          inherited edDtIniInv: TDateEdit
+            Size.Width = 209.999969482421900000
+          end
+          inherited Label1: TLabel
+            Size.Width = 209.999969482421900000
+          end
+        end
+        inherited LayDtFim: TLayout
+          Position.X = 239.000244140625000000
+          Size.Width = 241.000183105468800000
+          inherited RoundRect4: TRoundRect
+            Size.Width = 236.000183105468800000
+          end
+          inherited Label2: TLabel
+            Size.Width = 211.000183105468800000
+          end
+          inherited edDtFimInv: TDateEdit
+            Size.Width = 211.000183105468800000
+          end
+        end
+      end
+      inherited Layout1: TLayout
+        Size.Width = 480.000000000000000000
+        inherited RoundRect5: TRoundRect
+          Size.Width = 480.000000000000000000
+        end
+        inherited edDescIventario: TEdit
+          Size.Width = 375.000000000000000000
+        end
+        inherited imgPesqInventario: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+          Position.X = 410.000000000000000000
+        end
+      end
+      inherited lvInventario: TListView
+        Size.Width = 480.000000000000000000
+        Size.Height = 492.000000000000000000
+      end
+      inherited imgCameraInventario: TImage
+        MultiResBitmap.Height = 117
+        MultiResBitmap.Width = 117
+        MultiResBitmap.LoadSize = 1
+      end
+    end
+    inherited tbEntrada: TTabItem
+      ExplicitSize.cx = 8.000000000000000000
+      ExplicitSize.cy = 8.000000000000000000
+      inherited Layout3: TLayout
+        Size.Width = 480.000000000000000000
+        inherited imgPesqEntrada: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+          Position.X = 410.000000000000000000
+        end
+      end
+      inherited Layout4: TLayout
+        Size.Width = 480.000000000000000000
+        inherited Layout5: TLayout
+          Size.Width = 239.999969482421900000
+          inherited RoundRect8: TRoundRect
+            Size.Width = 239.999969482421900000
+          end
+          inherited edDtIniEnt: TDateEdit
+            Size.Width = 209.999969482421900000
+          end
+          inherited Label3: TLabel
+            Size.Width = 209.999969482421900000
+          end
+        end
+        inherited Layout6: TLayout
+          Position.X = 239.000244140625000000
+          Size.Width = 241.000183105468800000
+          inherited RoundRect9: TRoundRect
+            Size.Width = 236.000183105468800000
+          end
+          inherited Label4: TLabel
+            Size.Width = 211.000183105468800000
+          end
+          inherited edDtFimEnt: TDateEdit
+            Size.Width = 211.000183105468800000
+          end
+        end
+      end
+      inherited lvEntrada: TListView
+        Size.Width = 480.000000000000000000
+        Size.Height = 562.000000000000000000
+      end
+    end
+    inherited tbSaida: TTabItem
+      ExplicitSize.cx = 8.000000000000000000
+      ExplicitSize.cy = 8.000000000000000000
+    end
+    inherited tbImpressao: TTabItem
+      ExplicitSize.cx = 8.000000000000000000
+      ExplicitSize.cy = 8.000000000000000000
+      inherited layCodeBarImpressao: TLayout
+        Size.Width = 480.000000000000000000
+        inherited RoundRect10: TRoundRect
+          Size.Width = 480.000000000000000000
+        end
+        inherited edcodebarImpressao: TEdit
+          Size.Width = 375.000000000000000000
+        end
+        inherited imScannerImpressao: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+          Position.X = 410.000000000000000000
+        end
+      end
+      inherited layCodigoImpressao: TLayout
+        Size.Width = 480.000000000000000000
+        inherited RoundRect11: TRoundRect
+          Size.Width = 480.000000000000000000
+        end
+        inherited edCodigoImpressao: TEdit
+          Size.Width = 335.000000000000000000
+        end
+        inherited btnLimparImpressao: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+          Position.X = 370.000000000000000000
+        end
+        inherited imgPesqImpressao: TImage
+          MultiResBitmap.Height = 512
+          MultiResBitmap.Width = 512
+          Position.X = 425.000000000000000000
+        end
+      end
+      inherited layImpressaoRodape: TLayout
+        Position.Y = 553.000000000000000000
+        Size.Width = 480.000000000000000000
+        inherited RoundRect12: TRoundRect
+          Size.Width = 476.000000000000000000
+          inherited btnImprimir: TImage
+            MultiResBitmap.Height = 68
+            MultiResBitmap.Width = 71
+            Size.Width = 452.000000000000000000
+          end
+          inherited layImpressora: TLayout
+            Size.Width = 452.000000000000000000
+            inherited cbImpressora: TComboBox
+              Size.Width = 452.000000000000000000
+              Size.Height = 40.000000000000000000
+            end
+          end
+        end
+      end
+      inherited layListasImpressao: TLayout
+        Size.Width = 480.000000000000000000
+        Size.Height = 415.000000000000000000
+        inherited RecListaImpressao: TRectangle
+          Size.Width = 480.000000000000000000
+          Size.Height = 415.000000000000000000
+          inherited lvImpressao: TListView
+            Size.Width = 480.000000000000000000
+          end
+          inherited recSelecionados: TRectangle
+            Size.Width = 480.000000000000000000
+            Size.Height = 222.000000000000000000
+            inherited lblSelecionados: TLabel
+              Size.Width = 456.000000000000000000
+              TextSettings.Font.StyleExt = {00070000000000000004000000}
+            end
+            inherited lvSelecionadosImpressao: TListView
+              Size.Width = 480.000000000000000000
+              Size.Height = 188.000000000000000000
+            end
+          end
+        end
+      end
+    end
+  end
+end
