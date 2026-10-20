@@ -1,4 +1,5 @@
 object frmProdutoDetalhe: TfrmProdutoDetalhe
+  OnShow = FormShow
   Left = 0
   Top = 0
   Caption = 'Detalhe do Produto'

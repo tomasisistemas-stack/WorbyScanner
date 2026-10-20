@@ -5268,6 +5268,8 @@ object frmLogin: TfrmLogin
   FormFactor.Width = 320
   FormFactor.Height = 480
   FormFactor.Devices = [Desktop]
+  OnActivate = FormActivate
+  OnResize = FormResize
   OnShow = FormShow
   DesignerMasterStyle = 3
   object Layout1: TLayout

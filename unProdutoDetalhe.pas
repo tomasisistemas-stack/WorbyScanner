@@ -36,6 +36,7 @@ type
     lbTituloPreco: TListBoxItem;
     lbPreco: TListBoxItem;
     procedure imgVoltarClick(Sender: TObject);
+    procedure FormShow(Sender: TObject);
   private
     procedure Limpar;
     procedure CarregarImagem(const AImagem: TBytes);
@@ -49,7 +50,15 @@ var
 
 implementation
 
+uses
+  unSafeArea;
+
 {$R *.fmx}
+
+procedure TfrmProdutoDetalhe.FormShow(Sender: TObject);
+begin
+  ApplySafeArea(Self);
+end;
 
 function IsImageBytes(const B: TBytes): Boolean;
 begin

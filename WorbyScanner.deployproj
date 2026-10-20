@@ -4,8 +4,8 @@
         <ProjectFileVersion>12</ProjectFileVersion>
     </ProjectExtensions>
     <PropertyGroup>
-        <DeviceId Condition="'$(Platform)'=='Android'">Nexus_6</DeviceId>
-        <DeviceId Condition="'$(Platform)'=='Android64'">Pixel_9_Pro</DeviceId>
+        <DeviceId Condition="'$(Platform)'=='Android'">Pixel_9_Pro</DeviceId>
+        <DeviceId Condition="'$(Platform)'=='Android64'">2775e263</DeviceId>
         <DeviceId Condition="'$(Platform)'=='iOSDevice64'"/>
         <DeviceId Condition="'$(Platform)'=='iOSSimARM64'"/>
     </PropertyGroup>

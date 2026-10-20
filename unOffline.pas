@@ -35,6 +35,7 @@ type
     procedure imgReconectarClick(Sender: TObject);
     procedure tmConexaoTimer(Sender: TObject);
     procedure imgSairClick(Sender: TObject);
+    procedure FormShow(Sender: TObject);
   private
     { Private declarations }
   public
@@ -50,7 +51,12 @@ implementation
 
 
 uses
-  unFuncoes;
+  unFuncoes, unSafeArea;
+
+procedure TfrmOffline.FormShow(Sender: TObject);
+begin
+  ApplySafeArea(Self);
+end;
 
 procedure TfrmOffline.imgReconectarClick(Sender: TObject);
 begin

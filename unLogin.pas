@@ -36,6 +36,8 @@ type
     procedure RRAcessarClick(Sender: TObject);
     procedure imSairClick(Sender: TObject);
     procedure FormShow(Sender: TObject);
+    procedure FormActivate(Sender: TObject);
+    procedure FormResize(Sender: TObject);
   private
     { Private declarations }
     FScaledLargeScreen: Boolean;
@@ -54,7 +56,7 @@ implementation
 
 uses
 
-   unDMRest, unPrincipal, Loading;
+   unDMRest, unPrincipal, Loading, unSafeArea;
 
 {$R *.fmx}
 
@@ -101,8 +103,21 @@ end;
 
 procedure TfrmLogin.FormShow(Sender: TObject);
 begin
+  ApplySafeArea(Self);
   ApplyLargeScreenScale;
   LoadLogin;
+end;
+
+procedure TfrmLogin.FormActivate(Sender: TObject);
+begin
+  // O login e criado antes de Application.Run. Neste momento a janela Android
+  // ja esta anexada e os WindowInsets estao disponiveis.
+  ApplySafeArea(Self);
+end;
+
+procedure TfrmLogin.FormResize(Sender: TObject);
+begin
+  ApplySafeArea(Self);
 end;
 
 procedure TfrmLogin.ApplyLargeScreenScale;

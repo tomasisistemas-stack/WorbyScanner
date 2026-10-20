@@ -1,4 +1,5 @@
 object frmOffline: TfrmOffline
+  OnShow = FormShow
   Left = 0
   Top = 0
   Caption = 'Sistema Offline'

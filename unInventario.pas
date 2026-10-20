@@ -56,7 +56,7 @@ implementation
 {$R *.fmx}
 
 uses
-   unDMRest, Loading, unPrincipal;
+   unDMRest, Loading, unPrincipal, unSafeArea;
 
 function IsImageBytes(const B: TBytes): Boolean;
 begin
@@ -90,6 +90,7 @@ end;
 
 procedure TfrmInventario.FormShow(Sender: TObject);
 begin
+  ApplySafeArea(Self);
   ApplyLargeScreenScale;
   CarregarDadosProduto;
 end;
@@ -101,7 +102,7 @@ begin
   if trim(edAcerto.Text) = '' then
   begin
     lbMensagem.Visible := true;
-    lbMensagem.Text := '� necess�rio preencher o valor do acerto!';
+    lbMensagem.Text := 'É necessário preencher o valor do acerto!';
     edacerto.setfocus;
     exit;
   end;

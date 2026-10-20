@@ -14,7 +14,7 @@ uses
   FireDAC.DApt.Intf, Data.DB, FireDAC.Comp.DataSet, FireDAC.Comp.Client,
   Data.Bind.EngExt, Fmx.Bind.DBEngExt, System.Rtti, System.Bindings.Outputs, System.StrUtils, System.Generics.Collections,
   Fmx.Bind.Editors, Data.Bind.Components, Data.Bind.DBScope, Data.Bind.Controls,
-  Fmx.Bind.Navigator, System.Notification, unDMRest, unFuncoes;
+  Fmx.Bind.Navigator, System.Notification, unDMRest, unFuncoes, unSafeArea;
 
 type
   TfrmPrincipal = class(TForm)
@@ -2405,6 +2405,7 @@ begin
 end;
 procedure TfrmPrincipal.FormShow(Sender: TObject);
 begin
+  ApplySafeArea(Self);
   ApplyLargeScreenScale;
   ConfigurarBuscaProdutos;
   AtualizarBoundsBuscaProdutos;
@@ -2426,6 +2427,7 @@ end;
 
 procedure TfrmPrincipal.FormResize(Sender: TObject);
 begin
+  ApplySafeArea(Self);
   AtualizarBoundsBuscaProdutos;
 end;
 
